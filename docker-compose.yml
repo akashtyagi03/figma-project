@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    container_name: react-assignment
+    ports:
+      - "8080:80"
